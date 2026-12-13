@@ -12,4 +12,4 @@ KNN, Naive Bayes). KNN (k=5) gave the best result, 56.8% accuracy.
 Public dataset from Kaggle: [BMW stock data 1996-2024](https://www.kaggle.com/datasets/mhassansaboor/bmw-stock-data-1996-2024).
 
 ## How to run
-Download the dataset, put it in the same folder as the scripts and run the main script in MATLAB.
+Download the dataset, put it in the same folder as `ProiectBMW.m` and run it in MATLAB.
