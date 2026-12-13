@@ -9,7 +9,7 @@ Pearson correlation, and next-day price direction classification (Decision Tree,
 KNN, Naive Bayes). KNN (k=5) gave the best result, 56.8% accuracy.
 
 ## Data
-Public dataset from Kaggle (add the link here).
+Public dataset from Kaggle: [BMW stock data 1996-2024](https://www.kaggle.com/datasets/mhassansaboor/bmw-stock-data-1996-2024).
 
 ## How to run
 Download the dataset, put it in the same folder as the scripts and run the main script in MATLAB.
